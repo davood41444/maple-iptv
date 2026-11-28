@@ -26,7 +26,8 @@ Step-by-step instructions for every device: [install guide](https://mapleonlines
 ## Features
 
 - **Live TV:** categories, favorites, recently watched and fast channel switching
-- **TV guide:** every channel's programs on a timeline, and catch-up of past programs when your provider records them
+- **TV guide:** every channel's programs on a timeline, reminders for later programs, and catch-up of past programs when your provider records them
+- **Sleep timer** and **playback speed**, and picture-in-picture on Android phones
 - **Movies and series:** posters, plot, rating and cast, seasons and episodes, and continue watching
 - **Audio and subtitles:** choose the audio track and subtitles, and set the subtitle size, color and font
 - **Downloads:** save movies and episodes on Windows, Mac, Linux and Android phones and tablets, and watch them offline
