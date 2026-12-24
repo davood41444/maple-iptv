@@ -19,6 +19,7 @@ Maple IPTV is free, with every feature and no limits. You don't need an account.
 | Mac, macOS 10.13 to 12 | [MapleIPTV-Mac-Legacy.dmg](https://github.com/davood41444/maple-iptv/releases/latest/download/MapleIPTV-Mac-Legacy.dmg) |
 | Linux | [AppImage](https://github.com/davood41444/maple-iptv/releases/latest/download/MapleIPTV-Linux.AppImage) · [.deb for Ubuntu and Debian](https://github.com/davood41444/maple-iptv/releases/latest/download/MapleIPTV-Linux.deb) |
 | Samsung TV | [MapleIPTV-SamsungTV.wgt](https://github.com/davood41444/maple-iptv/releases/latest/download/MapleIPTV-SamsungTV.wgt) (see the install guide) |
+| Roku TVs and players | Coming soon to the Roku Channel Store |
 | iPhone and iPad | Coming soon |
 
 Step-by-step instructions for every device: [install guide](https://mapleonlinesolutions.com/maple-iptv/install).

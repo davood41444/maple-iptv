@@ -21,6 +21,7 @@ Maple IPTV رایگان است، با همه‌ی امکانات و بدون م�
 | مک، macOS 10.13 تا 12 | [MapleIPTV-Mac-Legacy.dmg](https://github.com/davood41444/maple-iptv/releases/latest/download/MapleIPTV-Mac-Legacy.dmg) |
 | لینوکس | [AppImage](https://github.com/davood41444/maple-iptv/releases/latest/download/MapleIPTV-Linux.AppImage) · [فایل deb برای اوبونتو و دبیان](https://github.com/davood41444/maple-iptv/releases/latest/download/MapleIPTV-Linux.deb) |
 | تلویزیون سامسونگ | [MapleIPTV-SamsungTV.wgt](https://github.com/davood41444/maple-iptv/releases/latest/download/MapleIPTV-SamsungTV.wgt) (راهنمای نصب را ببینید) |
+| تلویزیون و دستگاه‌های Roku | به‌زودی در فروشگاه Roku |
 | آیفون و آیپد | به‌زودی |
 
 راهنمای قدم‌به‌قدم نصب روی هر دستگاه: [راهنمای نصب](https://mapleonlinesolutions.com/maple-iptv/install?lang=fa).
